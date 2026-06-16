@@ -1,0 +1,9 @@
+.env
+auditorias.db
+venv/
+ENV/
+env/
+__pycache__/
+*.pyc
+
+repomix-output.xml

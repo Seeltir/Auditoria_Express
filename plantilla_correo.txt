@@ -1,0 +1,13 @@
+Hola equipo de {nombre_empresa},
+
+Espero que estén muy bien. Estaba revisando su sitio web y me pareció muy interesante la propuesta base que tienen. Sin embargo, analizando un poco la interfaz y la estructura de conversión con herramientas técnicas, noté un par de detalles que podrían estar haciéndoles perder clientes potenciales:
+
+{puntos_debiles}
+Para solucionar esto, {propuesta_mejora}
+
+En {agencia_nombre} nos dedicamos justamente a optimizar plataformas digitales para evitar que dejen dinero sobre la mesa. ¿Les interesaría agendar una breve charla de 10 minutos esta semana para mostrarles cómo podríamos corregir esto rápido?
+
+Quedo atento. ¡Un saludo!
+
+{remitente_nombre}
+{remitente_cargo} en {agencia_nombre}
