@@ -7,3 +7,5 @@ __pycache__/
 *.pyc
 
 repomix-output.xml
+test_pipeline.py
+actualizar_emails.py
